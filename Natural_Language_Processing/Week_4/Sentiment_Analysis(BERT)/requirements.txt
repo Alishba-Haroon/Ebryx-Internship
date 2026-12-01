@@ -1,0 +1,10 @@
+torch
+transformers>=4.46
+datasets
+accelerate
+scikit-learn
+matplotlib
+seaborn
+shap
+gradio
+numpy
