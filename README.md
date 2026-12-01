@@ -139,8 +139,6 @@ Open the folder of the track you want to explore and run the notebooks in order.
 - [x] Natural Language Processing tasks
 - [x] Final capstone & deployment demo
 
-> Update this checklist as you finish each part.
-
 ---
 
 ## 🤝 Connect
