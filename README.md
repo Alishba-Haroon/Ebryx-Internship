@@ -150,4 +150,4 @@ Open the folder of the track you want to explore and run the notebooks in order.
 
 ## 📄 License
 
-This repository is for educational and portfolio purposes. Feel free to reference it with attribution.# -Ebryx-Internship
+This repository is for educational and portfolio purposes. Feel free to reference it with attribution.# Ebryx-Internship
